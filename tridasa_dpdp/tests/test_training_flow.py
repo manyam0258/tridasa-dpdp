@@ -42,7 +42,7 @@ class TestTrainingFlow(IntegrationTestCase):
 		self.read_all_slides()
 		paper = api.start_attempt(self.assignment)
 		self.assertNotIn("correct", json.dumps(paper))
-		self.assertEqual(len({q["topic"] for q in paper["questions"]}), 10)
+		self.assertEqual(len({q["topic"] for q in paper["questions"]}), 5)
 
 	def test_pass_issues_certificate(self):
 		self.read_all_slides()

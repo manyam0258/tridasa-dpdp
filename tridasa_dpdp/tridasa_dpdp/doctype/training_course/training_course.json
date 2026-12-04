@@ -118,7 +118,7 @@
    "label": "Assessment"
   },
   {
-   "default": "10",
+   "default": "5",
    "fieldname": "questions_per_attempt",
    "fieldtype": "Int",
    "label": "Questions per Attempt",
